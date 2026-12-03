@@ -1,0 +1,15 @@
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.exe
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.deps.json
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.runtimeconfig.json
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\bin\Debug\net10.0-windows\SupermarketMdi.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\refint\SupermarketMdi.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\SupermarketMdi.genruntimeconfig.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\ref\SupermarketMdi.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\SupermarketMdi\SupermarketMdi\SupermarketMdi\obj\Debug\net10.0-windows\Supermar.7A36C1F2.Up2Date

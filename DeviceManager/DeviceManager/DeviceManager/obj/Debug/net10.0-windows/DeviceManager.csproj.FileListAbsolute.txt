@@ -1,0 +1,15 @@
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\bin\Debug\net10.0-windows\DeviceManager.exe
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\bin\Debug\net10.0-windows\DeviceManager.deps.json
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\bin\Debug\net10.0-windows\DeviceManager.runtimeconfig.json
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\bin\Debug\net10.0-windows\DeviceManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\bin\Debug\net10.0-windows\DeviceManager.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\refint\DeviceManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceManager.genruntimeconfig.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\ref\DeviceManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\DeviceManager\DeviceManager\DeviceManager\obj\Debug\net10.0-windows\DeviceMa.2C470167.Up2Date

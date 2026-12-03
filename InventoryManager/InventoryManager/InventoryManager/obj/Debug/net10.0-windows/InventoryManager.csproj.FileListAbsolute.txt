@@ -1,0 +1,15 @@
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.exe
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.deps.json
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.runtimeconfig.json
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\bin\Debug\net10.0-windows\InventoryManager.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.AssemblyInfoInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.AssemblyInfo.cs
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\refint\InventoryManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.pdb
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\InventoryManager.genruntimeconfig.cache
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\ref\InventoryManager.dll
+C:\Users\LOQ\OneDrive\New folder\.Net\InventoryManager\InventoryManager\InventoryManager\obj\Debug\net10.0-windows\Inventor.C89416D4.Up2Date
